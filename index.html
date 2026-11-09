@@ -107,731 +107,258 @@
 <body>
   <main>
   <h1>Privacy Policy for Cubix: Block Master</h1>
-  <p class="updated">Last updated: November 5, 2026</p>
+  <p class="updated">Last updated: November 9, 2026 &middot; Applies to Cubix version 3.0.0 and later</p>
 
   <div class="summary">
     <h2>Summary</h2>
     <ul>
-      <li>Cubix does not ask for an account, a name, an email address, or any other personal detail.</li>
+      <li>Cubix does not ask for an account, a name, an email address, your age or any other personal detail.</li>
+      <li>Your game progress (scores, coins, jokers, themes, daily quests and settings) is stored on your device.</li>
       <li>
-        <strong>Leaderboards are optional.</strong> Only if you choose to connect with
-        <strong>Google Play Games</strong> on the Leaderboards screen are your Play Games
-        player name, picture and scores used to show the leaderboards. The whole game works
-        without connecting, and Cubix never connects on its own.
+        <strong>Google Play Games is optional.</strong> If you use it, your progress can be backed up
+        to your own Google Play Games account (cloud save) and your best score can appear on a
+        leaderboard. The whole game works without it.
       </li>
-      <li>The game itself runs entirely offline on your device. Your settings and items never leave your device, and your scores leave it only if you choose to connect Google Play Games.</li>
-      <li>The only data that leaves the device is what the advertising providers need in order to deliver an advertisement.</li>
       <li>
-        The advertising provider derives an <strong>approximate location</strong> (your
-        country, and potentially your city or region) from your IP address, in order to
-        show advertisements appropriate for where you are and to prevent fraud.
-        <strong>No precise location is ever collected</strong> &mdash; Cubix requests no
-        location permission and uses no device location service.
+        Cubix uses <strong>Google Firebase</strong> to receive anonymous usage statistics, crash reports
+        and game settings (such as prices and difficulty). These are not linked to your name and are
+        never used for advertising.
       </li>
-      <li><strong>Cubix does not collect or transmit the Android Advertising ID.</strong> The permission that would allow it has been removed from the app.</li>
+      <li>
+        Advertisements appear <strong>only when you choose to watch one</strong> to continue a game after the
+        board fills up. There are no banner or interstitial advertisements.
+      </li>
+      <li>
+        The advertising provider derives an <strong>approximate location</strong> (country, possibly region)
+        from your IP address. <strong>No precise location is ever collected</strong> &mdash; Cubix requests no
+        location permission.
+      </li>
+      <li><strong>Cubix does not collect or transmit the Android Advertising ID.</strong> The permission that would allow it has been removed from the app, and advertising-ID collection is switched off in every library.</li>
       <li><strong>Every user is treated as a child.</strong> Personalized and interest-based advertising is disabled for everyone, without exception.</li>
+      <li>Purchases are processed entirely by Google Play. We never see your payment details.</li>
       <li>Cubix does not sell personal information.</li>
     </ul>
   </div>
 
   <section>
     <h2>1. Introduction</h2>
-
     <p>
-      Cubix: Block Master ("Cubix", "the Game") is developed and published by
-      AeroShift Games ("we", "us").
-    </p>
-
-    <p>
-      This Privacy Policy explains what information is and is not processed when
-      you play Cubix, including information processed by the advertising providers,
-      by Google Play and, if you choose to use it, by Google Play Games. It applies to
-      the Cubix application distributed through
-      Google Play.
+      Cubix: Block Master (&ldquo;Cubix&rdquo;, &ldquo;the Game&rdquo;) is developed and published by
+      AeroShift Games (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This Privacy Policy explains what information is
+      and is not processed when you play Cubix, including information processed by Google Firebase,
+      by the advertising providers, by Google Play and, if you use it, by Google Play Games. It applies
+      to the Cubix application distributed through Google Play (package com.cubixgame.blockmaster).
     </p>
   </section>
 
   <section>
     <h2>2. Information We Do Not Collect</h2>
-
-    <p>
-      Cubix has no user accounts of its own. The only sign-in is the optional Google
-      Play Games connection described in section 10, which you start yourself and
-      which uses your existing Google Play Games profile. We do not ask for, and the
-      Game has no ability to obtain:
-    </p>
-
+    <p>Cubix has no user accounts of its own. We do not ask for, and the Game has no ability to obtain:</p>
     <ul>
       <li>Your name, email address, postal address or phone number</li>
       <li>Your date of birth or age &mdash; the Game contains no age question at all</li>
       <li>Your contacts, calendar, photos, videos, audio files or documents</li>
-      <li>
-        Your precise location. Cubix requests no location permission and uses no
-        device location service such as GPS, Wi-Fi scanning or cell tower lookup.
-        An approximate, region-level location is inferred by the advertising
-        provider from your IP address; this is described in section 3.
-      </li>
+      <li>Your precise location (no location permission, no GPS, Wi-Fi scanning or cell tower lookup)</li>
       <li>Microphone or camera access</li>
-      <li>The Android Advertising ID (see section 5)</li>
+      <li>The Android Advertising ID (see section 6)</li>
+      <li>Your payment card or bank details (purchases are handled by Google Play, see section 8)</li>
     </ul>
-
     <p>
-      Cubix requests no permission that requires your approval, so no permission
-      dialog is ever shown to you. The permissions it holds are granted at install
-      time: <code>INTERNET</code> and network state (to load advertisements and to
-      communicate with Google Play Billing and, if you connect it, Google Play Games),
-      vibration (for haptic feedback, which can be switched off in Settings), Google
-      Play Billing, and system permissions that the Google and advertising libraries
-      use to run their background tasks. None of them gives access to your location,
-      contacts, files, camera or microphone.
+      The only permission that may show a dialog is the <strong>notification permission</strong> on
+      Android 13 and later, which Cubix asks for once, after your first game. Notifications are optional,
+      are created on your device (no server sends them) and can be switched off at any time in the
+      Game&rsquo;s Settings or in Android settings. The other permissions are granted at install time:
+      internet and network state (for advertisements, Firebase, Google Play Billing and Google Play Games),
+      vibration (for haptic feedback, which can be switched off in Settings), Google Play Billing, and the
+      system permissions that Google and advertising libraries need to run. None of them gives access to your
+      location, contacts, files, camera or microphone.
     </p>
   </section>
 
   <section>
-    <h2>3. Information Processed Automatically</h2>
-
+    <h2>3. Data Stored on Your Device</h2>
     <p>
-      When an advertisement is requested, the advertising provider (see section 10)
-      processes a limited set of technical information in order to select, deliver
-      and measure that advertisement and to detect fraudulent or invalid traffic.
-      This may include:
-    </p>
-
-    <div class="tablewrap">
-      <table>
-        <tr>
-          <th>Information</th>
-          <th>Why</th>
-        </tr>
-        <tr>
-          <td>Device model, manufacturer, screen size, operating system version</td>
-          <td>To render the advertisement correctly on your device</td>
-        </tr>
-        <tr>
-          <td>App version, advertising SDK version, network connection type</td>
-          <td>Technical compatibility and reliability</td>
-        </tr>
-        <tr>
-          <td>IP address</td>
-          <td>
-            Required in order to deliver any internet request at all, and used to
-            detect fraudulent or invalid advertising traffic
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <strong>Approximate location</strong> &mdash; your country, and
-            potentially your city or wider region, inferred by the advertising
-            provider from your IP address
-          </td>
-          <td>
-            To deliver advertisements that are appropriate for your country and
-            legally permitted there, to show them in a suitable language, and to
-            prevent fraud. This is derived from the IP address only. Cubix does
-            not use GPS, Wi-Fi scanning, cell tower lookup or any other device
-            location service, requests no location permission, and never receives
-            or stores a precise location.
-          </td>
-        </tr>
-        <tr>
-          <td>
-            App-scoped identifiers generated by Android or by the advertising SDKs,
-            such as the Android App Set ID (an identifier shared only by apps from
-            the same developer, which can be reset and is <strong>not</strong> the
-            Advertising ID)
-          </td>
-          <td>
-            To limit how often the same advertisement is shown, to measure
-            advertising delivery and to detect fraud. Never used for personalized
-            advertising or to track you across other developers' apps
-          </td>
-        </tr>
-        <tr>
-          <td>
-            Advertisement events (that an advertisement was requested, shown,
-            closed, or that a rewarded advertisement was completed)
-          </td>
-          <td>
-            To deliver the reward you chose to watch an advertisement for, to
-            report advertising performance, and to prevent fraud
-          </td>
-        </tr>
-        <tr>
-          <td>Purchase and transaction status</td>
-          <td>
-            Provided to the Game by Google Play so that a purchased item can be
-            delivered. Handled by Google Play, not by us (see section 8)
-          </td>
-        </tr>
-      </table>
-    </div>
-
-    <p>
-      Consistent with this, the Google Play Data safety declaration for Cubix
-      discloses approximate location, app interaction data, technical diagnostic
-      data and device or other identifiers as collected or shared for advertising
-      delivery, performance measurement and fraud prevention, and, only for players who connect Google
-      Play Games, a Play Games player identifier and game scores used for the
-      leaderboards (see section 10). None of it is used for personalized or
-      interest-based advertising, and none of it is used to build a profile of you.
-    </p>
-
-    <p>
-      This information is processed by the advertising providers, not stored on our
-      own servers. AeroShift Games operates no server and maintains no database of
-      users; there is no back end of ours to which Cubix sends anything. Leaderboard
-      scores, if you connect Google Play Games, are stored by Google.
+      The Game saves your progress in its private app storage on your device: best score, last score,
+      coins, jokers, owned and selected themes, daily quest and daily reward progress, an unfinished game,
+      settings (sound, music, vibration, notifications, language) and the hours at which you usually play
+      (used only on your device to schedule reminder notifications at a convenient time). This data is not
+      sent to us. If you updated from an earlier version of Cubix, your previous best score, settings and
+      unlocked themes are moved into the new save file on your device once, the first time the new version opens.
     </p>
   </section>
 
   <section>
-    <h2>4. Advertising</h2>
-
+    <h2>4. Usage Statistics, Crash Reports and Remote Settings (Google Firebase)</h2>
     <p>
-      Cubix displays advertising through <strong>Unity LevelPlay</strong>, a
-      mediation service operated by Unity Technologies. LevelPlay selects which
-      advertising network fills a given advertisement slot. The networks currently
-      configured are <strong>Unity Ads</strong> and <strong>ironSource Ads</strong>
-      (both operated by Unity Technologies), <strong>Liftoff Monetize</strong>
-      (Liftoff Mobile, Inc.) and <strong>InMobi</strong> (InMobi Pte. Ltd.). Every
-      one of them receives the same fixed child-directed, non-personalized
-      configuration described below, and every advertising request is marked as
-      directed to children, so that advertising unsuitable for children (for
-      example gambling, alcohol or adult content) is not served.
+      Cubix uses three Google Firebase services, operated by Google LLC:
     </p>
-
-    <p>
-      <strong>Advertising content is limited to material suitable for all ages.</strong>
-      In addition to the child-directed designation sent with every request, the
-      advertising accounts for Cubix are configured with the most restrictive
-      content settings each network offers: the advertising age limit is set to the
-      strictest, all-ages level (so advertisements for apps rated for older players,
-      such as casino and gambling apps, are not shown); editorial content moderation
-      is set to &ldquo;strict&rdquo;; and the following advertising categories are
-      blocked: gambling, alcohol (beer, cocktails, wine), dating, sexuality and adult
-      content, illegal content (including drugs), violent or otherwise non-standard
-      content, hunting and weapons, religion, and politics. All networks used are
-      certified under Google Play's Families Self-Certified Ads SDK Program, which
-      requires that advertising shown to children is appropriate for them.
-    </p>
-
-    <p>
-      <strong>Advertising is always clearly labelled.</strong> Every place where the
-      Game offers to show an advertisement says so in plain words (for example
-      &ldquo;Watch an ad&rdquo;), and an advertisement only appears after you tap such a
-      labelled button or, for interstitials, between games. No advertisement is
-      placed inside, or styled like, the game board or the game's own buttons.
-    </p>
-
-    <p>The Game contains two advertisement formats (it shows no banner advertisements):</p>
-
     <ul>
       <li>
-        <strong>Interstitial advertisements</strong> &mdash; a full-screen
-        advertisement that may appear after a game has ended, when you choose to
-        play again.
+        <strong>Firebase Analytics</strong> &mdash; anonymous events about how the Game is used, for example
+        that a game started or ended (with its score and number of cleared lines), that a joker was used,
+        that the store was opened, that a quest was completed or that a purchase was made. Firebase assigns a
+        random app-instance identifier to the installation; it is not your name, email or Advertising ID.
+        Advertising-ID collection, Android ID (SSAID) collection and advertising personalization signals are
+        disabled, and the consent signals for advertising storage, advertising user data and advertising
+        personalization are permanently set to &ldquo;denied&rdquo;.
       </li>
       <li>
-        <strong>Rewarded advertisements</strong> &mdash; entirely optional. These
-        are shown only when you deliberately choose to watch one: to continue
-        playing when the board is full, to double the daily gift, or to get a free
-        power-up when one has run out (a few times a day). The reward is given only
-        when the advertisement has been watched to the end. Nothing is lost if you decline.
+        <strong>Firebase Crashlytics</strong> &mdash; if the Game crashes or reports an error, a crash report is
+        sent containing technical details (device model, Android version, app version, the error and the code
+        location where it happened, and the Game&rsquo;s language setting).
+      </li>
+      <li>
+        <strong>Firebase Remote Config</strong> &mdash; the Game downloads settings such as joker prices, reward
+        amounts and difficulty values so that we can balance the Game without an update. This only downloads
+        values; it does not upload your data.
       </li>
     </ul>
-
     <p>
-      <strong>All advertising in Cubix is non-personalized.</strong> Before the
-      advertising service is started, and before any advertising network is
-      contacted, Cubix applies a single fixed privacy configuration to every
-      user: the child-directed designation is enabled, the "do not sell my
-      personal information" signal is enabled, consent for interest-based
-      advertising is recorded as not given, and the device identifier opt-out is
-      enabled. There is no setting, no region check, and no code path in Cubix
-      that can produce a different advertising configuration for any user.
-    </p>
-
-    <p>
-      Advertisements are therefore contextual only. Where an approximate location
-      is used, it is used solely to decide which advertisements may lawfully and
-      sensibly be shown in your country &mdash; it is not used to profile you, not
-      combined with an identifier, and not used to target you across other apps or
-      websites.
+      We use this information only to understand which parts of the Game work well, to fix bugs and to balance
+      the Game. It is never used for advertising, never combined with advertising data and never used to
+      identify you. Firebase data is processed and stored by Google under its own privacy terms
+      (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>).
+      Analytics data is retained by Firebase for up to 14 months; crash reports for up to 90 days.
     </p>
   </section>
 
   <section>
-    <h2>5. Advertising ID</h2>
-
+    <h2>5. Advertising</h2>
     <p>
-      <strong>Cubix does not collect, use or transmit the Android Advertising ID
-      (AAID), and cannot do so.</strong>
+      Cubix contains <strong>only rewarded advertisements</strong>. One is shown only when you deliberately
+      tap the clearly labelled &ldquo;Watch ad and continue&rdquo; button after the board has filled up, to receive a
+      fresh set of pieces and continue the same game (at most twice per game). Instead of watching, you can also
+      continue with coins, or end the game. There are no banner advertisements and no interstitial (pop-up)
+      advertisements anywhere in the Game.
     </p>
-
-    <p>This is enforced in two independent ways:</p>
-
-    <ul>
-      <li>
-        The <code>com.google.android.gms.permission.AD_ID</code> permission is
-        explicitly removed from the app's manifest, so the published application
-        does not hold that permission at all.
-      </li>
-      <li>
-        The advertising service is additionally instructed, at start-up, not to
-        request or transmit any device advertising identifier.
-      </li>
-    </ul>
-
     <p>
-      This is a deliberate design decision made because Cubix treats every user as
-      a child, and Google Play Families policy does not permit transmitting the
-      Advertising ID from a child-directed app.
+      Advertisements are delivered through <strong>Unity LevelPlay</strong>, a mediation service operated by Unity
+      Technologies, which may fill the slot with <strong>Unity Ads</strong> or <strong>ironSource Ads</strong> (Unity
+      Technologies), <strong>Liftoff Monetize</strong> (Liftoff Mobile, Inc.) or <strong>InMobi</strong> (InMobi Pte. Ltd.).
+      Every advertising request is marked as <strong>directed to children (COPPA)</strong> and as coming from an app that
+      participates in Google Play&rsquo;s Families Self-Certified Ads SDK Program, GDPR consent for personalization is set to
+      &ldquo;no&rdquo; for everyone, and the advertising accounts use the strictest all-ages content settings, so that only
+      non-personalized advertising suitable for all ages is shown.
+    </p>
+    <p>
+      When an advertisement is requested, the advertising provider processes a limited set of technical information
+      to select, deliver and measure it and to detect fraud: device model and operating system version, app and SDK
+      version, network type, IP address, an approximate location derived from the IP address, app-scoped identifiers
+      such as the Android App Set ID (which is <strong>not</strong> the Advertising ID), and advertisement events (requested,
+      shown, closed, reward earned). This information is processed by the advertising providers, not stored by us.
     </p>
   </section>
 
   <section>
-    <h2>6. Children</h2>
-
+    <h2>6. Advertising ID</h2>
     <p>
-      Cubix is a simple block-puzzle game suitable for a general audience,
-      including children.
-    </p>
-
-    <p>
-      <strong>Cubix treats every user as a child, without exception.</strong> The
-      Game contains no age question, stores no age, and has no branch anywhere in
-      its code that could apply a less protective configuration to anyone. This
-      means that the protections described below apply to all users regardless of
-      their actual age, and regardless of whether their age is known:
-    </p>
-
-    <ul>
-      <li>No personalized or interest-based advertising is shown to anyone.</li>
-      <li>No advertising identifier is collected or transmitted.</li>
-      <li>No personal information is requested from the user at any point.</li>
-      <li>
-        Google Play Games is never connected automatically. The leaderboards only
-        appear after the player chooses to connect on the Leaderboards screen, and
-        nothing in the Game depends on it. Google decides whether an account may use
-        Google Play Games at all (for example, it may be restricted on a child's
-        supervised account), and controls who can see a Play Games profile.
-      </li>
-      <li>
-        No precise location is collected. The approximate location described in
-        section 3 is region-level information inferred from an IP address, is not
-        stored by us, and is not linked to any identifier or profile.
-      </li>
-      <li>
-        The Game contains no chat, no messaging and no user-generated content, and has
-        no user profiles of its own. The only social feature is the optional Google Play
-        Games leaderboards, which show other players' Play Games names, pictures and
-        scores, and show yours to them according to your Play Games profile visibility.
-      </li>
-      <li>
-        The Game contains no links out to social media, and no links to external
-        websites other than this Privacy Policy itself, which can be opened from the
-        Game's Settings screen and is displayed in the device's own browser.
-      </li>
-    </ul>
-
-    <p>
-      We do not knowingly collect personal information from children under 13 (or
-      the equivalent minimum age in your jurisdiction). Because Cubix asks for no
-      personal information from anybody, we do not believe such information can be
-      collected through the Game.
+      Cubix does not collect, use or transmit the Android Advertising ID. The
+      <code>com.google.android.gms.permission.AD_ID</code> permission is removed from the app, so the Advertising ID
+      is unavailable to the Game and to every library inside it, and advertising-ID collection is additionally switched
+      off in Firebase.
     </p>
   </section>
 
   <section>
-    <h2>7. Information for Parents</h2>
-
+    <h2>7. Children</h2>
     <p>
-      If you are a parent or guardian and you believe that a child has provided
-      personal information through Cubix, or if you have any question about how
-      Cubix handles children's data, please contact us at the address in
-      section 17. We will respond and, where personal information has been
-      collected, delete it.
-    </p>
-
-    <p>
-      All game data created by playing Cubix &mdash; scores, settings, themes and
-      power-ups &mdash; is stored only on the device. A parent can remove all of it
-      at any time without contacting us, by following the steps in section 13.
-    </p>
-
-    <p>
-      In-app purchases can be restricted or disabled on the device through the
-      Google Play Store's parental controls and purchase authentication settings.
-    </p>
-
-    <p>
-      If a child has connected Google Play Games, a parent can see and change who can
-      see the child's Play Games profile, and can delete the Play Games data stored
-      for Cubix, in the Google Play Games app (Settings, then "Delete Play Games account
-      &amp; data"). Google Family Link also lets parents manage what a supervised account can use.
+      Cubix is suitable for all ages. Because we do not ask for anyone&rsquo;s age, we treat every player as a child: no
+      personalized or interest-based advertising, no Advertising ID, no account, no chat, no user-generated content and
+      no way to contact other players. Parents can contact us at any time using the address in section 15; where any
+      information about a child has been processed, we will help to have it deleted.
     </p>
   </section>
 
   <section>
     <h2>8. In-App Purchases</h2>
-
     <p>
-      Cubix offers optional in-app purchases of consumable gameplay power-ups.
-      Purchasing anything is never required in order to play.
-    </p>
-
-    <p>
-      All purchases are processed by <strong>Google Play Billing</strong>. Payment
-      is handled entirely by Google. AeroShift Games never receives, sees or
-      stores your payment card details, your billing address, or your Google
-      account information.
-    </p>
-
-    <p>
-      What Cubix receives from Google Play is a confirmation that a specific
-      product was purchased, together with a purchase token. That token is stored
-      only on your device, and only so that the same purchase cannot be granted to
-      you twice and so that a purchase is not lost if the Game is closed before the
-      item is delivered. It is never sent anywhere.
-    </p>
-
-    <p>
-      Google Play processes transaction information in accordance with Google's own
-      privacy policy and payment terms.
+      Cubix offers optional purchases: coin packs, a one-time starter pack, the treasure chest (coins collected while
+      playing) and board themes. Coins are used inside the Game to buy jokers or to continue a game. All purchases are
+      processed by <strong>Google Play Billing</strong>; we never receive your name, payment card or billing address. Google
+      Play tells the Game only which item was bought and a purchase token, which the Game checks on your device so that it
+      can deliver the item and restore it if you reinstall. Purchases require the Google account on the device and can be
+      restricted by parents through Google Play&rsquo;s purchase approval and parental controls.
     </p>
   </section>
 
   <section>
-    <h2>9. Data Stored on Your Device</h2>
-
+    <h2>9. Google Play Games (optional)</h2>
     <p>
-      Cubix stores the following on your device only. None of it is transmitted to
-      us or to anyone else:
+      If you use Google Play Games, Cubix can (a) back up your progress (best score, coins, jokers, themes and settings) to
+      your own Google Play Games &ldquo;Saved Games&rdquo; storage, so it can be restored on a new device, and (b) submit your
+      best score to a Play Games leaderboard, where your Play Games player name and picture are shown next to it. Google Play
+      Games may sign you in automatically if you have enabled automatic sign-in in the Google Play Games app; otherwise you
+      can connect from the Game&rsquo;s Settings. Cubix never sees your Google account email or password. This data is stored by
+      Google and can be managed or deleted in the Google Play Games app and your Google account. The Game works fully without it.
     </p>
+  </section>
 
+  <section>
+    <h2>10. Other Google Services</h2>
     <ul>
-      <li>Music and sound effect settings</li>
-      <li>Haptic feedback and ambient sound settings</li>
-      <li>Language preference (English, Turkish, German, Spanish, French, Italian or Portuguese)</li>
-      <li>Your high score and lifetime game statistics (for example games played and lines cleared)</li>
-      <li>Achievements, daily gift progress and daily puzzle results (stars and best scores)</li>
-      <li>An unfinished game, so that it can be continued after the app is closed</li>
-      <li>How many optional reward advertisements were watched today for free power-ups (to apply the daily limit)</li>
-      <li>Whether you chose to connect Google Play Games</li>
-      <li>Which cosmetic board themes you have unlocked, and which one is selected</li>
-      <li>How many gameplay power-ups you own</li>
-      <li>Purchase tokens for purchases already delivered, as described in section 8</li>
+      <li><strong>Google Play In-App Review</strong> &mdash; after you set a new best score, the Game may ask Google Play to show its
+        standard rating dialog. Google decides whether to show it; your rating is sent to Google, not to us.</li>
+      <li><strong>Google Play services</strong> &mdash; used by the libraries above to run on your device.</li>
     </ul>
-
-    <p>
-      The game itself is a fully self-contained package. It loads no content from
-      the internet except the leaderboards (and the pictures of the players on them)
-      if you connect Google Play Games, and contains no web tracking, no cookies, no
-      analytics service and no crash reporting service of its own.
-    </p>
   </section>
 
   <section>
-    <h2>10. Third-Party Services</h2>
-
-    <p>
-      The following third-party services are integrated into Cubix. They act as
-      independent controllers of the information they process and are governed by
-      their own privacy policies:
-    </p>
-
-    <div class="tablewrap">
-      <table>
-        <tr>
-          <th>Service</th>
-          <th>Purpose</th>
-          <th>Privacy Policy</th>
-        </tr>
-        <tr>
-          <td>Unity LevelPlay (Unity Technologies)</td>
-          <td>Advertising mediation</td>
-          <td>
-            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">
-              unity.com/legal/game-player-and-app-user-privacy-policy
-            </a>
-          </td>
-        </tr>
-        <tr>
-          <td>Unity Ads (Unity Technologies)</td>
-          <td>Advertising delivery</td>
-          <td>
-            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">
-              unity.com/legal/game-player-and-app-user-privacy-policy
-            </a>
-          </td>
-        </tr>
-        <tr>
-          <td>ironSource Ads (Unity Technologies)</td>
-          <td>Advertising delivery</td>
-          <td>
-            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">
-              unity.com/legal/game-player-and-app-user-privacy-policy
-            </a>
-          </td>
-        </tr>
-        <tr>
-          <td>Liftoff Monetize (Liftoff Mobile, Inc.)</td>
-          <td>Advertising delivery</td>
-          <td>
-            <a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener">
-              liftoff.io/privacy-policy
-            </a>
-          </td>
-        </tr>
-        <tr>
-          <td>InMobi (InMobi Pte. Ltd.)</td>
-          <td>Advertising delivery</td>
-          <td>
-            <a href="https://www.inmobi.com/privacy-policy" target="_blank" rel="noopener">
-              inmobi.com/privacy-policy
-            </a>
-          </td>
-        </tr>
-        <tr>
-          <td>Google Play Billing (Google LLC)</td>
-          <td>Processing in-app purchases</td>
-          <td>
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-              policies.google.com/privacy
-            </a>
-          </td>
-        </tr>
-        <tr>
-          <td>Google Play Games Services (Google LLC) &mdash; optional</td>
-          <td>
-            Leaderboards, only after you choose to connect. Google receives your Play
-            Games player identifier and the scores Cubix submits (your best score, your
-            total daily-puzzle stars and your total lines cleared), and shows them with
-            your Play Games name and picture on the Cubix leaderboards. Google's Play
-            Games SDK may also collect diagnostic and usage data to keep the service
-            working.
-          </td>
-          <td>
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-              policies.google.com/privacy
-            </a>
-          </td>
-        </tr>
-        <tr>
-          <td>Google Play Services (Google LLC)</td>
-          <td>App distribution and platform functionality</td>
-          <td>
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
-              policies.google.com/privacy
-            </a>
-          </td>
-        </tr>
-      </table>
-    </div>
-
-    <p>
-      We do not integrate any analytics provider, any crash reporting provider, any
-      social network SDK, or any attribution or tracking SDK. Google Play Games is the
-      only service through which other players can see anything about you, and only
-      if you connect it.
-    </p>
-  </section>
-
-  <section>
-    <h2>11. How Information Is Used</h2>
-
-    <p>Information described in section 3 is used only to:</p>
-
+    <h2>11. Third-Party Services</h2>
     <ul>
-      <li>Select, deliver and display advertisements in a non-personalized way</li>
-      <li>
-        Show advertisements that are appropriate and lawful for your country or
-        region, based on the approximate location described in section 3
-      </li>
-      <li>Deliver the in-game reward for a rewarded advertisement you chose to watch</li>
-      <li>Measure advertising performance in aggregate</li>
-      <li>Detect and prevent fraud, abuse and invalid advertising traffic</li>
-      <li>Deliver in-app purchases you have made</li>
-      <li>Show the leaderboards, if you chose to connect Google Play Games</li>
-      <li>Maintain the security, stability and compatibility of the Game</li>
-      <li>Comply with legal obligations and platform requirements</li>
+      <li>Google Firebase Analytics, Crashlytics and Remote Config &mdash; <a href="https://firebase.google.com/support/privacy">privacy information</a></li>
+      <li>Unity LevelPlay, Unity Ads and ironSource Ads &mdash; <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">privacy policy</a></li>
+      <li>Liftoff Monetize &mdash; <a href="https://liftoff.io/privacy-policy/">privacy policy</a></li>
+      <li>InMobi &mdash; <a href="https://www.inmobi.com/privacy-policy">privacy policy</a></li>
+      <li>Google Play Billing, Google Play Games Services, Google Play In-App Review and Google Play services &mdash;
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
     </ul>
-
-    <p>
-      It is <strong>not</strong> used to build an advertising profile of you, to
-      target you across other apps or websites, or for any form of behavioural
-      advertising.
-    </p>
   </section>
 
   <section>
     <h2>12. Data Sharing and Sale</h2>
-
     <p>
-      <strong>We do not sell personal information.</strong> Cubix transmits the
-      "do not sell my personal information" signal to the advertising providers for
-      every user, on every session.
-    </p>
-
-    <p>
-      We do not share information with anyone other than the service providers
-      listed in section 10, and only to the extent necessary for those services to
-      deliver advertisements, process purchases, show the optional leaderboards, and
-      prevent fraud. If you connect Google Play Games, your Play Games name, picture
-      and scores are visible to other players on the leaderboards, as set by your
-      Play Games profile visibility. We do not
-      share information with data brokers.
-    </p>
-
-    <p>
-      Information may be disclosed if required by law, court order, or a valid
-      request from a public authority.
+      We do not sell, rent or trade personal information, and we do not share it for cross-context behavioral advertising.
+      Information is processed only by the service providers listed in section 11, and only as necessary for them to provide
+      their service. AeroShift Games operates no server and keeps no database of players.
     </p>
   </section>
 
   <section>
     <h2>13. Data Retention and Deletion</h2>
-
     <p>
-      <strong>Data on your device.</strong> Everything listed in section 9 remains
-      on your device until you remove it. You can delete all of it at any time, and
-      no request to us is needed:
-    </p>
-
-    <ul>
-      <li>
-        Uninstall Cubix, <em>or</em>
-      </li>
-      <li>
-        Open your device's <em>Settings &rarr; Apps &rarr; Cubix &rarr; Storage</em>
-        and choose <em>Clear data</em>.
-      </li>
-    </ul>
-
-    <p>
-      Either action permanently erases your scores, settings, themes and power-ups.
-      Apart from leaderboard scores (below), none of it was ever copied off your
-      device, so nothing remains anywhere else.
-    </p>
-
-    <p>
-      <strong>Leaderboard data.</strong> If you connected Google Play Games, your
-      scores are stored by Google. You can delete the Play Games data stored for
-      Cubix, or your whole Play Games profile, in the Google Play Games app (Settings,
-      then "Delete Play Games account &amp; data"), where you can also remove a single
-      game's data.
-    </p>
-
-    <p>
-      <strong>Data held by service providers.</strong> Information processed by
-      the advertising networks or by Google is retained according to their own retention practices and
-      legal obligations, as described in their privacy policies linked in
-      section 10. Requests concerning that information can be made to them
-      directly, or to us using the contact address in section 17 and we will assist.
-    </p>
-
-    <p>
-      <strong>Our own retention.</strong> AeroShift Games operates no server and
-      keeps no user database, so we hold no personal information to retain or
-      delete, other than the contents of any email you choose to send us.
+      Data on your device is deleted when you uninstall Cubix or clear its storage in Android settings. Firebase data is deleted
+      automatically after the retention periods in section 4; you can also ask us to request its deletion. Saved Games and
+      leaderboard data can be deleted in the Google Play Games app or your Google account settings. Advertising providers keep
+      their data according to their own policies; you can contact them directly or ask us for help.
     </p>
   </section>
 
   <section>
-    <h2>14. Your Rights</h2>
-
+    <h2>14. Your Rights and Security</h2>
     <p>
-      Depending on where you live, you may have rights over your personal
-      information. Cubix is built so that most of these rights are already
-      satisfied by default: we hold no account, no profile and no identifier
-      belonging to you.
-    </p>
-
-    <p>
-      <strong>European Economic Area, United Kingdom and Switzerland (GDPR / UK
-      GDPR).</strong> You have the right to access, rectify, erase, restrict or
-      object to the processing of your personal data, and the right to data
-      portability. You also have the right to lodge a complaint with your local
-      supervisory authority. Where advertising data is processed, the legal basis
-      is our legitimate interest in funding and operating a free game, limited to
-      contextual, non-personalized advertising; we do not rely on consent for
-      interest-based advertising, because no interest-based advertising is shown.
-    </p>
-
-    <p>
-      <strong>California (CCPA / CPRA).</strong> You have the right to know what
-      personal information is collected, to request its deletion or correction, to
-      opt out of the sale or sharing of personal information, and not to be
-      discriminated against for exercising these rights. We do not sell or share
-      personal information as those terms are defined by the CPRA, and the opt-out
-      signal is applied for every user automatically.
-    </p>
-
-    <p>
-      To exercise any right, contact us at the address in section 17. We will
-      respond within the time required by applicable law.
+      Depending on where you live, you may have the right to access, correct, delete or object to the processing of personal
+      information. Because we hold no account and no player database, most data can be removed directly as described in section
+      13; for anything else, contact us and we will respond within 30 days. All network communication of the Game and of the
+      services above uses encrypted connections (HTTPS/TLS). The service providers may process data in countries other than
+      yours under appropriate safeguards.
     </p>
   </section>
 
   <section>
-    <h2>15. Security</h2>
-
-    <p>
-      All network communication made by the Game &mdash; advertising requests,
-      Google Play Billing and, if you connect it, Google Play Games &mdash; uses
-      encrypted HTTPS connections. Data stored on
-      your device is held in the app's private storage area, which other
-      applications cannot read.
-    </p>
-
-    <p>
-      We take reasonable measures to protect information and to reduce the risk of
-      unauthorised access, misuse or loss. However, no internet-based service or
-      electronic storage system can be guaranteed to be completely secure.
-    </p>
-  </section>
-
-  <section>
-    <h2>16. International Transfers</h2>
-
-    <p>
-      The service providers listed in section 10 operate globally and may process
-      information in countries other than your own, including the United States.
-      Those transfers are governed by the safeguards described in each provider's
-      privacy policy.
-    </p>
-  </section>
-
-  <section>
-    <h2>17. Contact</h2>
-
+    <h2>15. Contact</h2>
     <p>Developer: AeroShift Games</p>
-
-    <p>
-      Email:
-      <a href="mailto:aeroshiftgames@gmail.com">aeroshiftgames@gmail.com</a>
-    </p>
-
-    <p>
-      Please write "Cubix privacy" in the subject line so that your message reaches
-      the right place quickly. We aim to respond within 30 days.
-    </p>
+    <p>Email: <a href="mailto:aeroshiftgames@gmail.com">aeroshiftgames@gmail.com</a></p>
+    <p>Please write &ldquo;Cubix privacy&rdquo; in the subject line so that your message reaches the right place quickly.</p>
   </section>
 
   <section>
-    <h2>18. Changes to This Privacy Policy</h2>
-
+    <h2>16. Changes to This Privacy Policy</h2>
     <p>
-      This Privacy Policy may be updated when Cubix, its advertising or purchasing
-      systems, its third-party services, or the applicable legal requirements
-      change.
+      This Privacy Policy is updated when Cubix, its services or the legal requirements change. The current version is always
+      published on this page and the &ldquo;Last updated&rdquo; date at the top is revised with every change. Material changes are
+      published here before they take effect in the Game.
     </p>
-
-    <p>
-      The current version is always published on this page and the "Last updated"
-      date at the top is revised whenever a change is made. Material changes will
-      be reflected here before they take effect in the Game.
-    </p>
+    <p>See also our <a href="terms.html">Terms of Use</a>.</p>
   </section>
   </main>
 
